@@ -336,7 +336,7 @@ export default function App() {
               {visibleProjects.map((project) => (
                 <article
                   key={project.id}
-                  className="portfolio-card"
+                  className={`portfolio-card ${project.id === 0 ? 'youtube-ratio' : ''}`}
                   data-category={project.category.toLowerCase()}
                   onClick={() => openLightbox(project.id)}
                 >

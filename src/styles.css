@@ -515,6 +515,12 @@ button {
   box-shadow: 0 26px 60px rgba(0,0,0,0.28);
 }
 
+.portfolio-card.youtube-ratio video {
+  aspect-ratio: 16 / 9;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
 .featured-copy {
   padding: 18px 8px;
 }
