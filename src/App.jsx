@@ -13,16 +13,18 @@ const navLinks = [
 const defaultPortfolioData = normalizePortfolioData({
   videos: [
     { id: 0, title: 'Portfolio Reel', category: 'Reels', video: '/assets/videos/portfolio.mp4' },
-    { id: 1, title: 'Brand Story Reel', category: 'Short-form', video: '/assets/videos/short_form/short_form1.mp4' },
-    { id: 2, title: 'Fast-Paced Promo', category: 'Short-form', video: '/assets/videos/short_form/short_form2.mp4' },
-    { id: 3, title: 'Social Media Highlight', category: 'Short-form', video: '/assets/videos/short_form/short_form3.mp4' },
-    { id: 4, title: 'Product Launch Teaser', category: 'Short-form', video: '/assets/videos/short_form/short_form4.mp4' },
-    { id: 5, title: 'Brand Motion Graphics', category: 'Motion Graphics', video: '/assets/videos/motion_graphics/motion_graphics1.mp4' },
-    { id: 6, title: 'SaaS Intro Animation', category: 'Motion Graphics', video: '/assets/videos/motion_graphics/motion_graphics2.mp4' },
-    { id: 7, title: 'Long-Form Brand Story', category: 'Long-form', video: '/assets/videos/long_form/long_form1.mp4' },
-    { id: 8, title: 'Talking Head 1', category: 'Talking Head', video: '/assets/videos/Talking_head/Talking_head1.mp4' },
-    { id: 9, title: 'Talking Head 2', category: 'Talking Head', video: '/assets/videos/Talking_head/Talking_head2.mp4' },
-    { id: 10, title: 'Talking Head 3', category: 'Talking Head', video: '/assets/videos/Talking_head/Talking_head3.mp4' },
+    { id: 1, title: 'Fast-Paced Brand Story', category: 'Short-form', video: '/assets/videos/short_form/short_form1.mp4' },
+    { id: 2, title: 'Social Campaign Promo', category: 'Short-form', video: '/assets/videos/short_form/short_form2.mp4' },
+    { id: 3, title: 'Product Highlight Reel', category: 'Short-form', video: '/assets/videos/short_form/short_form3.mp4' },
+    { id: 4, title: 'Launch Teaser Campaign', category: 'Short-form', video: '/assets/videos/short_form/short_form4.mp4' },
+    { id: 5, title: 'Brand Motion Identity', category: 'Motion Graphics', video: '/assets/videos/motion_graphics/motion_graphics1.mp4' },
+    { id: 6, title: 'SaaS Explainer Animation', category: 'Motion Graphics', video: '/assets/videos/motion_graphics/motion_graphics2.mp4' },
+    { id: 7, title: 'Brand Documentary Film', category: 'Long-form', video: '/assets/videos/long_form/long_form1.mp4' },
+    { id: 8, title: 'Creator Story Interview', category: 'Talking Head', video: '/assets/videos/Talking_head/Talking_head1.mp4' },
+    { id: 9, title: 'Founder Spotlight', category: 'Talking Head', video: '/assets/videos/Talking_head/Talking_head2.mp4' },
+    { id: 10, title: 'Client Success Story', category: 'Talking Head', video: '/assets/videos/Talking_head/Talking_head3.mp4' },
+    { id: 11, title: 'Personal Brand Conversation', category: 'Talking Head', video: '/assets/videos/Talking_head/Talking_head4.mp4' },
+    { id: 12, title: 'Expert Insights Interview', category: 'Talking Head', video: '/assets/videos/Talking_head/Talking_head5.mp4' },
   ],
 });
 
