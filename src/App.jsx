@@ -12,7 +12,7 @@ const navLinks = [
 
 const defaultPortfolioData = normalizePortfolioData({
   videos: [
-    { id: 0, title: 'Portfolio Reel', category: 'Reels', video: '/assets/videos/Portfolio.mp4' },
+    { id: 0, title: 'Portfolio Reel', category: 'Reels', video: '/assets/videos/portfolio.mp4' },
     { id: 1, title: 'Brand Story Reel', category: 'Short-form', video: '/assets/videos/short_form/short_form1.mp4' },
     { id: 2, title: 'Fast-Paced Promo', category: 'Short-form', video: '/assets/videos/short_form/short_form2.mp4' },
     { id: 3, title: 'Social Media Highlight', category: 'Short-form', video: '/assets/videos/short_form/short_form3.mp4' },
@@ -22,7 +22,7 @@ const defaultPortfolioData = normalizePortfolioData({
     { id: 7, title: 'Long-Form Brand Story', category: 'Long-form', video: '/assets/videos/long_form/long_form1.mp4' },
     { id: 8, title: 'Talking Head 1', category: 'Talking Head', video: '/assets/videos/Talking_head/Talking_head1.mp4' },
     { id: 9, title: 'Talking Head 2', category: 'Talking Head', video: '/assets/videos/Talking_head/Talking_head2.mp4' },
-    { id: 10, title: 'Talking Head 3', category: 'Talking Head', video: '/assets/videos/Talking_head/Tolking_head3.mp4' },
+    { id: 10, title: 'Talking Head 3', category: 'Talking Head', video: '/assets/videos/Talking_head/Talking_head3.mp4' },
   ],
 });
 
@@ -154,7 +154,7 @@ export default function App() {
   useEffect(() => {
     const handleKeyDown = (event) => {
       if (event.key === 'Escape' && modalOpen) {
-        setModalOpen(false);
+        closeLightbox();
       }
     };
 
@@ -168,6 +168,11 @@ export default function App() {
   };
 
   const closeLightbox = () => {
+    const lightboxVideo = document.getElementById('lightboxVideo');
+    if (lightboxVideo) {
+      lightboxVideo.pause();
+      lightboxVideo.currentTime = 0;
+    }
     setModalOpen(false);
   };
 
@@ -336,7 +341,7 @@ export default function App() {
               {visibleProjects.map((project) => (
                 <article
                   key={project.id}
-                  className={`portfolio-card ${project.id === 0 ? 'youtube-ratio' : ''}`}
+                  className={`portfolio-card ${project.title.toLowerCase().includes('portfolio reel') ? 'youtube-ratio' : ''}`}
                   data-category={project.category.toLowerCase()}
                   onClick={() => openLightbox(project.id)}
                 >

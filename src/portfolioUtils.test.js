@@ -4,7 +4,7 @@ import assert from 'node:assert/strict';
 import { normalizePortfolioData, withBaseUrl } from './portfolioUtils.js';
 
 test('withBaseUrl prefixes asset URLs with the current Vite base path', () => {
-  assert.equal(withBaseUrl('/assets/videos/Portfolio.mp4', '/anasshamsudheenportfolio/'), '/anasshamsudheenportfolio/assets/videos/Portfolio.mp4');
+  assert.equal(withBaseUrl('/assets/videos/portfolio.mp4', '/anasshamsudheenportfolio/'), '/anasshamsudheenportfolio/assets/videos/portfolio.mp4');
   assert.equal(withBaseUrl('https://example.com/video.mp4', '/anasshamsudheenportfolio/'), 'https://example.com/video.mp4');
 });
 

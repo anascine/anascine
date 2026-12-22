@@ -519,7 +519,8 @@ button {
   aspect-ratio: 16 / 9;
   width: 100%;
   height: auto;
-  object-fit: contain;
+  object-fit: cover;
+  background: #060908;
 }
 .featured-copy {
   padding: 18px 8px;
